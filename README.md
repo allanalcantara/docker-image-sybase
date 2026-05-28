@@ -68,7 +68,7 @@ docker logs sybase
 ## Build Locally
 
 ```bash
-git clone https://github.com/<your-user>/docker-image-sybase.git
+git clone https://github.com/allanalcantara/docker-image-sybase.git
 cd docker-image-sybase
 docker build -t allanalc/sybase:16 .
 docker tag allanalc/sybase:16 allanalc/sybase:latest
